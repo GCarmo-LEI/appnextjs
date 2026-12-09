@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: {
+    remotePatterns: [new URL('https://deisishop.pw.deisi.ulusofona.pt/media/**')],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

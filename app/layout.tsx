@@ -27,6 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/tecnologias" className="hover:underline underline-offset-4">Tecnologias</Link>
           <Link href="/contador" className="hover:underline underline-offset-4">Contador</Link>
           <Link href="/input" className="hover:underline underline-offset-4">Input</Link>
+          <Link href="/produtos" className="hover:underline underline-offset-4">Produtos</Link>
         </nav>
       </header>
 
